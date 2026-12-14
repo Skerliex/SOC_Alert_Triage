@@ -1,0 +1,25 @@
+alert_id,timestamp,source,username,host,source_ip,event_type,description,severity_hint
+A001,2026-12-01T08:15:00,Windows Defender,abdelrahman,PC-001,192.0.2.10,Failed Login,Multiple failed login attempts,High
+A002,2026-12-01T08:20:00,Windows Defender,omar,PC-002,192.0.2.11,Successful Login,Normal user login,Low
+A003,2026-12-01T08:25:00,Firewall,unknown,SRV-001,198.51.100.10,Blocked Connection,Connection blocked by firewall,Medium
+A004,2026-12-01T08:30:00,Endpoint Security,omar,PC-003,192.0.2.12,Malware Detection,Suspicious executable detected,Critical
+A005,2026-12-01T08:35:00,Windows Defender,abdelrahman,PC-001,192.0.2.10,Account Lockout,Account locked after repeated failures,High
+A006,2026-12-01T09:00:00,Firewall,omar,PC-002,192.0.2.11,Allowed Connection,Normal outbound connection,Low
+A007,2026-12-01T09:10:00,IDS,unknown,SRV-002,198.51.100.20,Port Scan,Multiple ports accessed rapidly,High
+A008,2026-12-01T09:15:00,Endpoint Security,omar,PC-003,192.0.2.12,Quarantined File,Threat automatically quarantined,High
+A009,2026-12-01T09:20:00,Windows Defender,mona,PC-004,192.0.2.13,Failed Login,Single failed password attempt,Low
+A010,2026-12-01T09:25:00,Firewall,unknown,SRV-001,198.51.100.10,Blocked Connection,Repeated blocked external requests,High
+A011,2026-12-01T10:00:00,IDS,ahmed,PC-001,192.0.2.10,Unusual Traffic,Unusual outbound traffic detected,Medium
+A012,2026-12-01T10:10:00,Windows Defender,sara,PC-002,192.0.2.11,Successful Login,Expected login during work hours,Low
+A013,2026-12-01T10:20:00,Endpoint Security,mona,PC-004,192.0.2.13,Malware Detection,Potential malicious file detected,Critical
+A014,2026-12-01T10:30:00,IDS,unknown,SRV-002,198.51.100.20,SQL Injection,Possible SQL injection pattern,High
+A015,2026-12-01T10:45:00,Firewall,omar,PC-003,192.0.2.12,Blocked Connection,Known harmless test connection,Medium
+A016,2026-12-01T11:00:00,Windows Defender,ahmed,PC-001,192.0.2.10,Password Change,User changed password successfully,Low
+A017,2026-12-01T11:15:00,IDS,unknown,SRV-003,198.51.100.30,Brute Force,Repeated authentication attempts,High
+A018,2026-12-01T11:20:00,Endpoint Security,sara,PC-002,192.0.2.11,Quarantined File,Potentially unwanted application quarantined,Medium
+A019,2026-12-01T11:30:00,Firewall,unknown,SRV-001,198.51.100.10,Blocked Connection,Repeated connection attempts,Critical
+A020,2026-12-01T11:45:00,Windows Defender,mona,PC-004,192.0.2.13,Failed Login,Repeated login failures,High
+A021,2026-12-01T12:00:00,IDS,ahmed,PC-001,192.0.2.10,Unusual Traffic,Expected network scanning during maintenance,Medium
+A022,2026-12-01T12:15:00,Endpoint Security,omar,PC-003,192.0.2.12,Malware Detection,Confirmed malicious test sample,Critical
+A023,2026-12-01T12:30:00,Windows Defender,sara,PC-002,192.0.2.11,Failed Login,One mistyped password,Low
+A024,2026-12-01T12:45:00,Firewall,unknown,SRV-003,198.51.100.30,Allowed Connection,Approved internal service connection,Low
